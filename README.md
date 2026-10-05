@@ -1,5 +1,14 @@
-# 💫 About Me:
-🌱 I’m currently learning .NET
+# Hi, I'm Anish Neupane
+
+Backend and Full-stack Engineer from Kathmandu, Nepal. I build REST APIs and
+cloud-deployed services across .NET 8/ASP.NET Core, Ruby on Rails,
+Node.js/Express, and PHP, backed by PostgreSQL, Redis, JWT auth, background
+jobs (Hangfire, Sidekiq), and automated tests (xUnit, RSpec).
+
+Backend Contributor on Team Aergia (AI-native project management) and co-author
+of two peer-reviewed ICICSET 2025 machine-learning publications.
+
+Portfolio: https://anishkn.com.np
 
 
 ## 🌐 Socials:
