@@ -1,59 +1,60 @@
-<img align="right" width="22%" src="./art/anish.webp" alt="Anish Neupane">
+<p align="center">
+  <a href="https://anishkn.com.np/"><img width="100%" src="./art/cover.svg" alt="Anish Neupane — Backend and full-stack engineer in Kathmandu, Nepal"></a>
+</p>
 
-# Anish Neupane
+<p align="center">
+  <a href="https://anishkn.com.np/"><b>Portfolio</b></a> · <a href="https://anishkn.com.np/assets/anish-neupane-cv.pdf"><b>CV</b></a> · <a href="https://www.linkedin.com/in/anishkn04/"><b>LinkedIn</b></a> · <a href="mailto:anishkn04@gmail.com"><b>Email</b></a>
+</p>
 
-**Backend & full-stack engineer**　/　काठमाडौं, Nepal
+I’m **Anish**, a software engineer and registered assistant pharmacist. I build software for pathology labs in Kathmandu. After hours, I tinker with Linux. I even wrote a focus tool that makes me pass a quiz to quit.
 
-I write software for pathology labs. I’m also a registered assistant pharmacist, which explains why I care so much about what happens between a draft result and a signed report.
+> **Currently building　/　[PathoNet ↗](https://anishkn.com.np/#pathonet)**
+>
+> I’m building the screens lab staff use to enter results, verify reports and handle billing. My favorite detail so far is a calendar switch. A lab can change every date on a report from Gregorian to Bikram Sambat without rewriting a single record.
+>
+> `ASP.NET Core`　`PostgreSQL`　`Angular`
 
-[Portfolio](https://anishkn.com.np/)　·　[CV](https://anishkn.com.np/assets/anish-neupane-cv.pdf)　·　[LinkedIn](https://www.linkedin.com/in/anishkn04/)　·　[Email](mailto:anishkn04@gmail.com)
+### 01　/　Selected builds
 
-<br clear="right">
+<p align="center">
+  <a href="https://github.com/anishkn04/gtaskbar"><img width="376" src="./art/gtaskbar.svg" alt="gtaskbar — Google Tasks in the Linux tray"></a>
+  <a href="https://github.com/anishkn04/focus-mode"><img width="376" src="./art/focus.svg" alt="Focus Mode — quiz-locked sessions for Hyprland"></a>
+  <a href="https://anishkn.com.np/quiz/"><img width="376" src="./art/quiz.svg" alt="Driving Practice — 1,000 questions in English and Nepali"></a>
+  <a href="https://anishkn.com.np/imposter/"><img width="376" src="./art/imposter.svg" alt="Nepali Imposter — play with three or more players on one phone"></a>
+  <a href="https://anishkn.com.np/uigfConverter/"><img width="376" src="./art/uigf.svg" alt="UIGF Converter — move wish history between trackers"></a>
+  <a href="https://github.com/anishkn04/bajaj-pulsar-companion"><img width="376" src="./art/pulsar.svg" alt="Pulsar Companion — Android app with local ride data"></a>
+</p>
 
-## Day shift　/　[PathoNet](https://anishkn.com.np/#pathonet)
+<details>
+<summary><b>Behind the builds　＋　source code</b></summary>
 
-I’m building the screens lab staff use to enter results, verify reports and handle billing. The backend runs on **ASP.NET Core and PostgreSQL**, with **Angular** up front.
+Thunderbird synced my calendars, but I still wanted Google Tasks in my Linux tray. That’s how [gtaskbar](https://github.com/anishkn04/gtaskbar) started. I also put [Microsoft To Do in my status bar](https://github.com/anishkn04/ms-todo-quickshell).
 
-One deceptively small feature I enjoyed building was the calendar switch. A lab can move between Bikram Sambat and Gregorian dates on screen and in PDFs without rewriting a single record.
+[Driving Practice](https://github.com/anishkn04/quiz) generates 34 study guides from the same question bank as the timed tests. [Nepali Imposter](https://github.com/anishkn04/imposter) keeps roles private as players pass a phone around. [UIGF Converter](https://github.com/anishkn04/uigfConverter) splits a single export by account, entirely in the browser.
 
-## Night shift　/　Linux
+For a Rails project, see [ActiveStudy](https://github.com/anishkn04/ActiveStudy), a study group platform with shared rooms and weekly digests.
 
-<a href="https://github.com/anishkn04/gtaskbar"><img align="right" width="28%" src="./art/gtaskbar.webp" alt="My gtaskbar desktop client with a task reminder"></a>
+</details>
 
-Thunderbird could sync my calendars, but I still wanted Google Tasks in my system tray. So I learned my way around Rust and GTK4 and built [**gtaskbar**](https://github.com/anishkn04/gtaskbar).
+### 02　/　Last 365 days
 
-Then I built [**Focus Mode**](https://github.com/anishkn04/focus-mode) for Hyprland. To quit a session early, I have to pass a quiz.
-
-I also put [Microsoft To Do in my status bar](https://github.com/anishkn04/ms-todo-quickshell). Apparently, I’ll do anything to avoid opening a browser tab.
-
-<br clear="right">
-
-## Things you can use
-
-| Project | What it does | Code |
-| --- | --- | --- |
-| [Driving Practice](https://anishkn.com.np/quiz/) | Study 1,000 driving exam questions in English and Nepali. | [Source](https://github.com/anishkn04/quiz) |
-| [Nepali Imposter](https://anishkn.com.np/imposter/) | Pass one phone around a room and find out who’s bluffing. | [Source](https://github.com/anishkn04/imposter) |
-| [UIGF Converter](https://anishkn.com.np/uigfConverter/) | Move Genshin wish history between trackers without uploading your files. | [Source](https://github.com/anishkn04/uigfConverter) |
-| [ActiveStudy](https://as.anishkn.com.np/) | Run a study group with shared rooms and weekly digests. | [Source](https://github.com/anishkn04/ActiveStudy) |
-| Pulsar Companion | Keep ride data on your Android phone between logins. | [Source](https://github.com/anishkn04/bajaj-pulsar-companion) |
-
-## Last 365 days
+![Contribution activity over 26 fortnights](./art/activity.svg)
 
 <!-- activity:start -->
-`▃▂▆▃··▁·▁▁▂▁·▁▁▃█▃▃▆▁▆▇▅▇▆`
+**677 contributions** · 24 public repos · 7 stars
 
-**676 contributions** · 24 public repos · 7 stars
-
-HTML 5 · Python 4 · JavaScript 3 · TypeScript 2
+Primary languages by repo count · HTML 5 · Python 4 · JavaScript 3 · TypeScript 2
 <!-- activity:end -->
 
-<sub>Each bar covers two weeks, oldest first. Repo, star and language counts exclude forks. [How it works](./tools/activity.py)</sub>
+<sub>One bar per fortnight, oldest first. Repo, star and language counts exclude forks. [Source ↗](./tools/activity.py)</sub>
 
-## Two papers　/　ICICSET 2025
+### 03　/　Research
 
-I co-authored two machine learning papers on [seasonal vegetable prices at Kathmandu’s Kalimati market](https://doi.org/10.65091/icicset.v2i1.20) and [predicting the winner of a 100-ball cricket match](https://doi.org/10.65091/icicset.v2i1.30).
+I co-authored two machine learning papers for ICICSET 2025.
+
+- [Seasonal vegetable prices at Kathmandu’s Kalimati market ↗](https://doi.org/10.65091/icicset.v2i1.20)
+- [Predicting the winner of a 100-ball cricket match ↗](https://doi.org/10.65091/icicset.v2i1.30)
 
 ---
 
-[anishkn04@gmail.com](mailto:anishkn04@gmail.com)　·　[Medium](https://medium.com/@anishkn04)　·　[X](https://x.com/anishkn04)
+<p align="center"><b><a href="mailto:anishkn04@gmail.com">anishkn04@gmail.com</a></b> · <a href="https://medium.com/@anishkn04">Medium</a> · <a href="https://x.com/anishkn04">X</a></p>

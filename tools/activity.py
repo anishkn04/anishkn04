@@ -28,13 +28,19 @@ total = sum(n for _, n in days)
 # 26 equal two-week periods, ending today. The headline includes all 365 days.
 periods = [sum(n for _, n in days[i:i+14]) for i in range(1, 365, 14)]
 peak = max(1, max(periods))
-bars = "".join("·▁▂▃▄▅▆▇█"[(8*n + peak - 1) // peak] for n in periods)
+# The chart scales with the README column. Keep exact totals in Markdown.
+chart = ['<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="142" viewBox="0 0 1040 142">',
+         '<rect width="1040" height="142" rx="6" fill="#212120"/>']
+for i, n in enumerate(periods):
+    height = max(2, round(110 * n / peak))
+    color = "#ff5725" if n == peak else "#fff6df"
+    chart.append(f'<rect x="{17 + 39*i}" y="{126-height}" width="31" height="{height}" fill="{color}"><title>{n} contributions</title></rect>')
+chart.append("</svg>")
+Path("art/activity.svg").write_text("\n".join(chart) + "\n")
 summary = " · ".join(f"{lang} {num}" for lang, num in languages.most_common(4))
-activity = f"""`{bars}`
+activity = f"""**{total:,} contributions** · {len(projects)} public repos · {stars} stars
 
-**{total:,} contributions** · {len(projects)} public repos · {stars} stars
-
-{summary}
+Primary languages by repo count · {summary}
 """
 readme = Path("README.md")
 before, block = readme.read_text().split("<!-- activity:start -->")

@@ -18,7 +18,7 @@ jobs:
         run: python3 tools/activity.py
       - name: Publish updated counts
         run: |
-          git add README.md
+          git add README.md art/activity.svg
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
