@@ -1,57 +1,59 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./art/rooftop.png">
-  <img width="100%" src="./art/night.gif" alt="Anish Neupane at a rooftop workstation above Kathmandu, with the Himalayas in the distance">
-</picture>
+<img align="right" width="22%" src="./art/anish.webp" alt="Anish Neupane">
 
-<p align="center">
-  <b>Backend &amp; full-stack engineer · Kathmandu, Nepal</b><br>
-  <a href="https://anishkn.com.np/">Portfolio</a>　✦　<a href="https://anishkn.com.np/assets/anish-neupane-cv.pdf">CV</a>　✦　<a href="https://www.linkedin.com/in/anishkn04/">LinkedIn</a>　✦　<a href="mailto:anishkn04@gmail.com">Email</a>
-</p>
+# Anish Neupane
 
-<a href="https://anishkn.com.np/#pathonet"><img align="right" width="23%" src="./art/lab.svg" alt="PathoNet lab report"></a>
+**Backend & full-stack engineer**　/　काठमाडौं, Nepal
 
-### On my desk　·　[PathoNet](https://anishkn.com.np/#pathonet)
+I write software for pathology labs. I’m also a registered assistant pharmacist, which explains why I care so much about what happens between a draft result and a signed report.
 
-I’m Anish, a software engineer and registered assistant pharmacist. I’m building software for pathology labs with **ASP.NET Core, PostgreSQL and Angular**.
-
-One problem I liked solving was letting a lab switch between Gregorian and Bikram Sambat dates on reports without rewriting a single record.
+[Portfolio](https://anishkn.com.np/)　·　[CV](https://anishkn.com.np/assets/anish-neupane-cv.pdf)　·　[LinkedIn](https://www.linkedin.com/in/anishkn04/)　·　[Email](mailto:anishkn04@gmail.com)
 
 <br clear="right">
 
-### After hours
+## Day shift　/　[PathoNet](https://anishkn.com.np/#pathonet)
 
-I like tinkering with my Linux desktop. I even built a focus tool that makes me pass a quiz to quit.
+I’m building the screens lab staff use to enter results, verify reports and handle billing. The backend runs on **ASP.NET Core and PostgreSQL**, with **Angular** up front.
 
-<p align="center">
-  <a href="https://github.com/anishkn04/gtaskbar"><img width="374" src="./art/gtaskbar.svg" alt="gtaskbar — Google Tasks in the Linux tray, built with Rust and GTK4"></a>
-  <a href="https://github.com/anishkn04/ActiveStudy"><img width="374" src="./art/study.svg" alt="ActiveStudy — Rails study rooms with weekly digests"></a>
-  <a href="https://github.com/anishkn04/quiz"><img width="374" src="./art/quiz.svg" alt="Driving Practice — 1,000 questions in English and Nepali"></a>
-  <a href="https://github.com/anishkn04/focus-mode"><img width="374" src="./art/focus.svg" alt="Focus Mode — quiz-locked focus sessions for Hyprland"></a>
-  <a href="https://github.com/anishkn04/uigfConverter"><img width="374" src="./art/uigf.svg" alt="UIGF Converter — move wish history between trackers"></a>
-  <a href="https://github.com/anishkn04/bajaj-pulsar-companion"><img width="374" src="./art/pulsar.svg" alt="Pulsar Companion — Android motorcycle app with local ride data"></a>
-</p>
+One deceptively small feature I enjoyed building was the calendar switch. A lab can move between Bikram Sambat and Gregorian dates on screen and in PDFs without rewriting a single record.
 
-<p align="center"><a href="https://anishkn.com.np/quiz/">Take a driving test</a>　·　<a href="https://anishkn.com.np/imposter/">Play Nepali Imposter</a>　·　<a href="https://anishkn.com.np/uigfConverter/">Convert wish history</a></p>
+## Night shift　/　Linux
 
-### A year in Kathmandu
+<a href="https://github.com/anishkn04/gtaskbar"><img align="right" width="28%" src="./art/gtaskbar.webp" alt="My gtaskbar desktop client with a task reminder"></a>
 
-![A skyline built from my last 365 days of GitHub contributions](./art/city.svg)
+Thunderbird could sync my calendars, but I still wanted Google Tasks in my system tray. So I learned my way around Rust and GTK4 and built [**gtaskbar**](https://github.com/anishkn04/gtaskbar).
 
-<sub>One building per day, oldest on the left. More contributions mean taller buildings and more lights. Language counts group my public projects by primary language, excluding forks. [How it’s drawn](./tools/city.py)</sub>
+Then I built [**Focus Mode**](https://github.com/anishkn04/focus-mode) for Hyprland. To quit a session early, I have to pass a quiz.
 
-### My workbench
+I also put [Microsoft To Do in my status bar](https://github.com/anishkn04/ms-todo-quickshell). Apparently, I’ll do anything to avoid opening a browser tab.
 
-`</>`　**Services**　 C# · ASP.NET Core · Rails · Node.js<br>
-`▤`　 **Data and jobs**　 PostgreSQL · Redis · Hangfire · Sidekiq<br>
-`>_`　**Desktop and deployment**　 Rust · Python · Linux · Docker · AWS
+<br clear="right">
 
-### Research · From Kalimati to the cricket pitch
+## Things you can use
 
-I co-authored two machine learning papers for ICICSET 2025. We studied [seasonal prices at Kathmandu’s Kalimati market](https://doi.org/10.65091/icicset.v2i1.20) and [predicting the winner of a 100-ball cricket match](https://doi.org/10.65091/icicset.v2i1.30).
+| Project | What it does | Code |
+| --- | --- | --- |
+| [Driving Practice](https://anishkn.com.np/quiz/) | Study 1,000 driving exam questions in English and Nepali. | [Source](https://github.com/anishkn04/quiz) |
+| [Nepali Imposter](https://anishkn.com.np/imposter/) | Pass one phone around a room and find out who’s bluffing. | [Source](https://github.com/anishkn04/imposter) |
+| [UIGF Converter](https://anishkn.com.np/uigfConverter/) | Move Genshin wish history between trackers without uploading your files. | [Source](https://github.com/anishkn04/uigfConverter) |
+| [ActiveStudy](https://as.anishkn.com.np/) | Run a study group with shared rooms and weekly digests. | [Source](https://github.com/anishkn04/ActiveStudy) |
+| Pulsar Companion | Keep ride data on your Android phone between logins. | [Source](https://github.com/anishkn04/bajaj-pulsar-companion) |
 
-<p align="center"><a href="mailto:anishkn04@gmail.com">anishkn04@gmail.com</a>　·　<a href="https://medium.com/@anishkn04">Medium</a>　·　<a href="https://x.com/anishkn04">X</a></p>
+## Last 365 days
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./art/dawn.png">
-  <img src="./art/dawn.gif" width="100%" alt="Sunrise over the rooftops of Kathmandu">
-</picture>
+<!-- activity:start -->
+`▃▂▆▃··▁·▁▁▂▁·▁▁▃█▃▃▆▁▆▇▅▇▆`
+
+**676 contributions** · 24 public repos · 7 stars
+
+HTML 5 · Python 4 · JavaScript 3 · TypeScript 2
+<!-- activity:end -->
+
+<sub>Each bar covers two weeks, oldest first. Repo, star and language counts exclude forks. [How it works](./tools/activity.py)</sub>
+
+## Two papers　/　ICICSET 2025
+
+I co-authored two machine learning papers on [seasonal vegetable prices at Kathmandu’s Kalimati market](https://doi.org/10.65091/icicset.v2i1.20) and [predicting the winner of a 100-ball cricket match](https://doi.org/10.65091/icicset.v2i1.30).
+
+---
+
+[anishkn04@gmail.com](mailto:anishkn04@gmail.com)　·　[Medium](https://medium.com/@anishkn04)　·　[X](https://x.com/anishkn04)
