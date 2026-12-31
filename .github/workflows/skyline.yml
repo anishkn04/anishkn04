@@ -1,0 +1,27 @@
+name: Kathmandu skyline
+on:
+  schedule:
+    - cron: '37 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: skyline
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the public contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/city.py
+      - name: Publish changed artwork
+        run: |
+          git add art/city.svg
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Refresh the Kathmandu skyline"
+            git push
+          fi
