@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="396" height="124" viewBox="0 0 396 124">
-<rect width="396" height="120" rx="10" fill="#10132c"/>
-<path fill="#ffd16b" opacity=".09" d="M13 18H96V102H13Z"/>
-<path fill="#ffd16b" d="M13 18h11v2h-9v9h-2Z M96 102H85v-2h9v-9h2Z"/>
-<path transform="translate(23,28) scale(2)" d="M2 28L12 15H17L24 28 M13 28L14 24 M14 21V18 M24 24V13 M17 12L24 2L31 12Z M24 7V10 M2 16L8 7L13 12" fill="none" stroke="#ffd16b" stroke-width="1.6" shape-rendering="crispEdges"/>
-<text x="111" y="34" fill="#ffd16b" font-size="13" font-weight="bold" font-family="monospace">ENGLISH / नेपाली</text>
-<text x="110" y="65" font-size="23" font-weight="bold" fill="#fff1d8" font-family="sans-serif">Driving Practice</text>
-<text x="111" y="91" font-size="14" fill="#ced1ef" font-family="sans-serif">1,000 questions for Nepal’s roads.</text>
-<path d="M365 21h10v10m0-10-11 11" stroke="#ffd16b" stroke-width="2" fill="none"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="124" viewBox="0 0 396 124"><rect width="396" height="120" fill="#10132c" rx="10"/><path fill="#ffd16b" d="M13 18H96V102H13Z" opacity=".09"/><path fill="#ffd16b" d="M13 18h11v2h-9v9h-2Z M96 102H85v-2h9v-9h2Z"/><path fill="none" stroke="#ffd16b" stroke-width="1.6" d="M2 28L12 15H17L24 28 M13 28L14 24 M14 21V18 M24 24V13 M17 12L24 2L31 12Z M24 7V10 M2 16L8 7L13 12" shape-rendering="crispEdges" transform="translate(23,28) scale(2)"/><text x="111" y="34" fill="#ffd16b" font-family="monospace" font-size="13" font-weight="bold">ENGLISH / नेपाली</text><text x="110" y="65" fill="#fff1d8" font-family="sans-serif" font-size="23" font-weight="bold">Driving Practice</text><text x="111" y="91" fill="#ced1ef" font-family="sans-serif" font-size="14">1,000 questions for Nepal’s roads.</text><path fill="none" stroke="#ffd16b" stroke-width="2" d="M365 21h10v10m0-10-11 11"/></svg>

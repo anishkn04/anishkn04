@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="396" height="124" viewBox="0 0 396 124">
-<rect width="396" height="120" rx="10" fill="#10132c"/>
-<path fill="#7ccaff" opacity=".09" d="M13 18H96V102H13Z"/>
-<path fill="#7ccaff" d="M13 18h11v2h-9v9h-2Z M96 102H85v-2h9v-9h2Z"/>
-<path transform="translate(23,28) scale(2)" d="M8 4H4V13L1 16L4 19V28H8 M23 4H27V13L30 16L27 19V28H23 M8 16L13 14L16 7L19 14L24 16L19 18L16 25L13 18Z" fill="none" stroke="#7ccaff" stroke-width="1.6" shape-rendering="crispEdges"/>
-<text x="111" y="34" fill="#7ccaff" font-size="13" font-weight="bold" font-family="monospace">JAVASCRIPT / JSON</text>
-<text x="110" y="65" font-size="23" font-weight="bold" fill="#fff1d8" font-family="sans-serif">UIGF Converter</text>
-<text x="111" y="91" font-size="14" fill="#ced1ef" font-family="sans-serif">Move wish history between trackers.</text>
-<path d="M365 21h10v10m0-10-11 11" stroke="#7ccaff" stroke-width="2" fill="none"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="124" viewBox="0 0 396 124"><rect width="396" height="120" fill="#10132c" rx="10"/><path fill="#7ccaff" d="M13 18H96V102H13Z" opacity=".09"/><path fill="#7ccaff" d="M13 18h11v2h-9v9h-2Z M96 102H85v-2h9v-9h2Z"/><path fill="none" stroke="#7ccaff" stroke-width="1.6" d="M8 4H4V13L1 16L4 19V28H8 M23 4H27V13L30 16L27 19V28H23 M8 16L13 14L16 7L19 14L24 16L19 18L16 25L13 18Z" shape-rendering="crispEdges" transform="translate(23,28) scale(2)"/><text x="111" y="34" fill="#7ccaff" font-family="monospace" font-size="13" font-weight="bold">JAVASCRIPT / JSON</text><text x="110" y="65" fill="#fff1d8" font-family="sans-serif" font-size="23" font-weight="bold">UIGF Converter</text><text x="111" y="91" fill="#ced1ef" font-family="sans-serif" font-size="14">Move wish history between trackers.</text><path fill="none" stroke="#7ccaff" stroke-width="2" d="M365 21h10v10m0-10-11 11"/></svg>

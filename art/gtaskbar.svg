@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="396" height="124" viewBox="0 0 396 124">
-<rect width="396" height="120" rx="10" fill="#10132c"/>
-<path fill="#78eada" opacity=".09" d="M13 18H96V102H13Z"/>
-<path fill="#78eada" d="M13 18h11v2h-9v9h-2Z M96 102H85v-2h9v-9h2Z"/>
-<path transform="translate(23,28) scale(2)" d="M3 6H27V23H3Z M3 10H27 M8 14H15 M8 18H12 M19 19L22 22L30 13 M10 27H20" fill="none" stroke="#78eada" stroke-width="1.6" shape-rendering="crispEdges"/>
-<text x="111" y="34" fill="#78eada" font-size="13" font-weight="bold" font-family="monospace">RUST / GTK4</text>
-<text x="110" y="65" font-size="23" font-weight="bold" fill="#fff1d8" font-family="sans-serif">gtaskbar</text>
-<text x="111" y="91" font-size="14" fill="#ced1ef" font-family="sans-serif">Google Tasks in my Linux tray.</text>
-<path d="M365 21h10v10m0-10-11 11" stroke="#78eada" stroke-width="2" fill="none"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="124" viewBox="0 0 396 124"><rect width="396" height="120" fill="#10132c" rx="10"/><path fill="#78eada" d="M13 18H96V102H13Z" opacity=".09"/><path fill="#78eada" d="M13 18h11v2h-9v9h-2Z M96 102H85v-2h9v-9h2Z"/><path fill="none" stroke="#78eada" stroke-width="1.6" d="M3 6H27V23H3Z M3 10H27 M8 14H15 M8 18H12 M19 19L22 22L30 13 M10 27H20" shape-rendering="crispEdges" transform="translate(23,28) scale(2)"/><text x="111" y="34" fill="#78eada" font-family="monospace" font-size="13" font-weight="bold">RUST / GTK4</text><text x="110" y="65" fill="#fff1d8" font-family="sans-serif" font-size="23" font-weight="bold">gtaskbar</text><text x="111" y="91" fill="#ced1ef" font-family="sans-serif" font-size="14">Google Tasks in my Linux tray.</text><path fill="none" stroke="#78eada" stroke-width="2" d="M365 21h10v10m0-10-11 11"/></svg>

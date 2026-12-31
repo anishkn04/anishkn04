@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="396" height="124" viewBox="0 0 396 124">
-<rect width="396" height="120" rx="10" fill="#10132c"/>
-<path fill="#ffab80" opacity=".09" d="M13 18H96V102H13Z"/>
-<path fill="#ffab80" d="M13 18h11v2h-9v9h-2Z M96 102H85v-2h9v-9h2Z"/>
-<path transform="translate(23,28) scale(2)" d="M2 7L15 10L28 7V24L15 27L2 24Z M15 10V27 M6 13L11 14 M6 17L11 18 M20 2V14L23 11L25 13V2Z" fill="none" stroke="#ffab80" stroke-width="1.6" shape-rendering="crispEdges"/>
-<text x="111" y="34" fill="#ffab80" font-size="13" font-weight="bold" font-family="monospace">RAILS / REDIS</text>
-<text x="110" y="65" font-size="23" font-weight="bold" fill="#fff1d8" font-family="sans-serif">ActiveStudy</text>
-<text x="111" y="91" font-size="14" fill="#ced1ef" font-family="sans-serif">Study rooms with weekly digests.</text>
-<path d="M365 21h10v10m0-10-11 11" stroke="#ffab80" stroke-width="2" fill="none"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="124" viewBox="0 0 396 124"><rect width="396" height="120" fill="#10132c" rx="10"/><path fill="#ffab80" d="M13 18H96V102H13Z" opacity=".09"/><path fill="#ffab80" d="M13 18h11v2h-9v9h-2Z M96 102H85v-2h9v-9h2Z"/><path fill="none" stroke="#ffab80" stroke-width="1.6" d="M2 7L15 10L28 7V24L15 27L2 24Z M15 10V27 M6 13L11 14 M6 17L11 18 M20 2V14L23 11L25 13V2Z" shape-rendering="crispEdges" transform="translate(23,28) scale(2)"/><text x="111" y="34" fill="#ffab80" font-family="monospace" font-size="13" font-weight="bold">RAILS / REDIS</text><text x="110" y="65" fill="#fff1d8" font-family="sans-serif" font-size="23" font-weight="bold">ActiveStudy</text><text x="111" y="91" fill="#ced1ef" font-family="sans-serif" font-size="14">Study rooms with weekly digests.</text><path fill="none" stroke="#ffab80" stroke-width="2" d="M365 21h10v10m0-10-11 11"/></svg>
