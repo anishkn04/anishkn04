@@ -41,9 +41,9 @@ For a Rails project, see [ActiveStudy](https://github.com/anishkn04/ActiveStudy)
 ![Contribution activity over 26 fortnights](./art/activity.svg)
 
 <!-- activity:start -->
-**678 contributions** · 24 public repos · 7 stars
+**711 contributions** · 24 public repos · 7 stars
 
-Primary languages by repo count · HTML 5 · Python 4 · JavaScript 3 · TypeScript 2
+Primary languages by repo count · HTML 5 · JavaScript 4 · Python 3 · TypeScript 2
 <!-- activity:end -->
 
 <sub>One bar per fortnight, oldest first. Repo, star and language counts exclude forks. [Source ↗](./tools/activity.py)</sub>
